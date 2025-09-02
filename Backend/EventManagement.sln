@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EventManagement.Core", "EventManagement.Core\EventManagement.Core.csproj", "{46900FFE-30F4-4672-8A76-F4682B831462}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EventManagement.Infrastructure", "EventManagement.Infrastructure\EventManagement.Infrastructure.csproj", "{FC871D2E-CC55-4F60-B6DC-8A2F34BA9CB6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EventManagement.API", "EventManagement.API\EventManagement.API.csproj", "{1B3FD1A3-05CD-46C6-9BF4-6D19E5828AD1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{46900FFE-30F4-4672-8A76-F4682B831462}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46900FFE-30F4-4672-8A76-F4682B831462}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46900FFE-30F4-4672-8A76-F4682B831462}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46900FFE-30F4-4672-8A76-F4682B831462}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC871D2E-CC55-4F60-B6DC-8A2F34BA9CB6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC871D2E-CC55-4F60-B6DC-8A2F34BA9CB6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC871D2E-CC55-4F60-B6DC-8A2F34BA9CB6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC871D2E-CC55-4F60-B6DC-8A2F34BA9CB6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B3FD1A3-05CD-46C6-9BF4-6D19E5828AD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B3FD1A3-05CD-46C6-9BF4-6D19E5828AD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B3FD1A3-05CD-46C6-9BF4-6D19E5828AD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B3FD1A3-05CD-46C6-9BF4-6D19E5828AD1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
